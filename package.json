@@ -1,0 +1,6 @@
+{
+    "name": "metal-relay",
+    "type": "module",
+    "scripts": { "start": "node relay.mjs" },
+    "dependencies": { "ws": "^8.18.0" }
+  }
